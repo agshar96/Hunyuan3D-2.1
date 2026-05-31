@@ -1,5 +1,5 @@
---extra-index-url https://mirrors.cloud.tencent.com/pypi/simple/
---extra-index-url https://mirrors.aliyun.com/pypi/simple
+# --extra-index-url https://mirrors.cloud.tencent.com/pypi/simple/
+# --extra-index-url https://mirrors.aliyun.com/pypi/simple
 
 # Build Tools
 ninja==1.11.1.1
@@ -25,8 +25,8 @@ imageio==2.36.0
 scikit-image==0.24.0
 rembg==2.0.65
 realesrgan==0.3.0
-tb_nightly==2.18.0a20240726
-basicsr==1.4.2
+# tb_nightly==2.18.0a20240726
+# basicsr==1.4.2
 
 # 3D Mesh Processing
 trimesh==4.4.7
@@ -53,7 +53,7 @@ psutil==6.0.0
 cupy-cuda12x==13.4.1
 
 # Blender
-bpy==4.0
+bpy==4.2.0
 
 # ONNX Runtime
 onnxruntime==1.16.3
